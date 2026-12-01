@@ -14,7 +14,8 @@ Kubernetes, GitOps, Helm, CI/CD, Argo CD and Backstage.
 
 ### ElasticScan / Async Zap scanner build with FastApi and hosted on AWS ECS with ASG capacity provider (In Progress)
 
-An asynchronous scanning service that separates durable API acceptance from background execution, with an ECS deployment foundation managed through Terraform. Built with FastApi, Postgresql, SqlAlchemy, SNS/SQS, Keycloak
+An asynchronous scanning service that separates durable API acceptance from background execution, with an ECS deployment foundation managed through Terraform. Built with FastApi, Postgresql, SqlAlchemy, SNS/SQS, Keycloak.
+
 --> [explore the project](https://github.com/taxrakoto/elasticscan)
 
 ---
